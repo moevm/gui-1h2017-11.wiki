@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0B_sLuKXiLnudS09hMzJ0WmxjS3c/view)# Наименование проекта: "Техасский Холдем" 
+# Наименование проекта: "Техасский Холдем" 
 
 # Список участников: 
 
@@ -45,3 +45,4 @@ _Разработать архитектуру приложения (диагр�
 * Реализация логики
 * Визуализация
 
+[](https://drive.google.com/file/d/0B_sLuKXiLnudS09hMzJ0WmxjS3c/view)
