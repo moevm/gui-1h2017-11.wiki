@@ -43,4 +43,5 @@ _Разработать архитектуру приложения (диагр�
 * Разработка 
 * Реализация логики
 * Визуализация
+
 ![image](https://raw.githubusercontent.com/moevm/gui-1h2017-11/484dd52ef07e8e6744ada4aa289b726d4878e6af/imgs/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.PNG)
